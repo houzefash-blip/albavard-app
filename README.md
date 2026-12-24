@@ -40,7 +40,7 @@ Au premier lancement, Albavard télécharge sa voix (516 Mo). Ensuite, la dicté
 
 1. Ouvre `Albavard-Installation.exe`. Si ton navigateur hésite à le télécharger, choisis « Conserver ».
 2. Windows affiche « Windows a protégé votre ordinateur » : l'appli n'a pas la signature payante qu'il attend. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
-3. Clique sur « Installer », puis sur « Terminer ».
+3. Choisis Français ou English dans la petite fenêtre, puis « OK ». Clique ensuite sur « Installer », puis sur « Terminer ».
 4. Donne ton prénom et ton nom, teste ton micro, et laisse-lui le temps de télécharger sa voix.
 
 Pas de bouton « Exécuter quand même » ? Le « Contrôle intelligent des applications » est allumé sur ton PC. Il refuse les applis sans signature payante, et Albavard ne pourra pas s'y installer.
@@ -53,8 +53,9 @@ Pas de bouton « Exécuter quand même » ? Le « Contrôle intelligent des appl
 1. Ouvre `Albavard.dmg` et glisse l'albatros dans Applications.
 2. Ouvre Albavard. Ton Mac refuse la première fois : l'appli n'a pas l'accord payant d'Apple. Clique sur « Terminé », pas sur « Placer dans la corbeille ».
 3. Dans Réglages Système, « Confidentialité et sécurité », tout en bas, clique sur « Ouvrir quand même », puis donne le mot de passe de ton Mac.
-4. Autorise le micro, puis l'accessibilité, qui sert à voir les deux touches et à écrire à ta place.
-5. Depuis macOS 27.3, dans la page Accessibilité : clique sur « + », choisis Albavard, puis « Ignorer les protections du système ».
+4. Albavard s'ouvre : clique sur « Français » ou « English ».
+5. Autorise le micro, puis l'accessibilité, qui sert à voir les deux touches et à écrire à ta place.
+6. Depuis macOS 27.3, l'accessibilité se règle dans la page « Ignorer les protections du système et des apps » : clique sur « + », choisis Albavard, puis « Ignorer les protections du système », et accepte les avertissements.
 
 </details>
 

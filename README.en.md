@@ -33,6 +33,8 @@ The English version of the app will arrive with the first public release.
 </tr>
 </table>
 
+<p align="center"><img src="images/accueil-en.png" width="80%" alt="Albavard's home window"></p>
+
 ## Install
 
 <details>
@@ -40,10 +42,10 @@ The English version of the app will arrive with the first public release.
 
 1. Open `Albavard-Installation.exe`. If your browser hesitates to download it, choose "Keep".
 2. Windows shows "Windows protected your PC": the app doesn't have the paid signature it expects. Click "More info", then "Run anyway".
-3. Click "Install", then "Finish".
+3. Choose English or Français in the small window, then "OK". Next, click "Install", then "Finish".
 4. Enter your first and last name, test your microphone, and give it time to download its voice model.
 
-No "Run anyway" button? "Smart App Control" is turned on on your PC. It blocks apps without a paid signature, so Albavard can't be installed there.
+No "Run anyway" button? "Smart App Control" is active on your PC. It blocks apps without a paid signature, so Albavard can't be installed there.
 
 </details>
 
@@ -53,8 +55,9 @@ No "Run anyway" button? "Smart App Control" is turned on on your PC. It blocks a
 1. Open `Albavard.dmg` and drag the albatross to Applications.
 2. Open Albavard. Your Mac refuses the first time: the app doesn't have Apple's paid approval. Click "Done", not "Move to Trash".
 3. In System Settings, "Privacy & Security", at the very bottom, click "Open Anyway", then enter your Mac password.
-4. Allow the microphone, then accessibility, which lets it see the two keys and type for you.
-5. From macOS 27.3, this happens on the "System & App Protection Override" page: click "+", choose Albavard, then "Override System Protections", and accept the warnings.
+4. Albavard opens: click "English" or "Français".
+5. Allow the microphone, then accessibility, which lets it see the two keys and type for you.
+6. From macOS 27.3, this happens on the "System & App Protection Override" page: click "+", choose Albavard, then "Override System Protections", and accept the warnings.
 
 </details>
 
