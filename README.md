@@ -25,7 +25,7 @@ Au premier lancement, Albavard télécharge sa voix (516 Mo). Ensuite, la dicté
 </tr>
 <tr>
 <td valign="top"><b>Il écrit ce que tu dis.</b><br>Il enlève les « euh » et les mots répétés, écrit les nombres en chiffres et apprend les noms que tu lui donnes.</td>
-<td valign="top"><b>Il agit quand tu le demandes.</b><br>« Lance YouTube », « minuteur de dix minutes », « range mon bureau ». Il n'envoie rien et ne paie rien à ta place.</td>
+<td valign="top"><b>Il agit quand tu le demandes.</b><br>« Lance YouTube », « minuteur de dix minutes », « range mon bureau ». Il prépare tes mails et tes messages, mais c'est toi qui les envoies. Il ne paie jamais rien.</td>
 </tr>
 </table>
 
@@ -58,13 +58,25 @@ Pas de bouton « Exécuter quand même » ? Le « Contrôle intelligent des appl
 
 ## Ta voix et tes données
 
-Ta voix est transcrite sur ton ordinateur et n'est envoyée à personne. Albavard va sur Internet pour télécharger sa voix au premier lancement, et quand tu demandes au bosseur quelque chose qui s'y trouve : une recherche, une vidéo, la météo. Seuls les mots de ta demande partent alors vers le site concerné.
+Ta voix est transcrite sur ton ordinateur et n'est envoyée à personne. Pas de mesure d'usage, pas de rapport d'erreur.
+
+Albavard contacte lui-même trois sites, qui voient ton adresse IP comme pour toute visite :
+
+| Site | Quand | Ce qu'il reçoit |
+|---|---|---|
+| GitHub | Une fois, au premier lancement | Rien : Albavard y télécharge sa voix |
+| YouTube | Quand tu demandes une vidéo ou une musique | Les mots cherchés |
+| Open-Meteo | Quand tu demandes la météo | La ville que tu as donnée |
+
+Le reste s'ouvre dans ton navigateur ou tes applis, avec tes comptes : Google, Maps, Claude, ChatGPT, WhatsApp, mail ou agenda reçoivent alors les mots que tu as dits.
+
+Tes réglages, tes mots, tes notes, tes rappels et l'historique de tes dictées restent sur ton ordinateur. L'historique est chiffré et tu peux le couper. Le son de ta voix n'est jamais gardé.
 
 ## Conditions et licences
 
 Projet personnel et gratuit, fourni tel quel, sans garantie. Ce dépôt contient les installateurs, pas le code de l'appli.
 
-Albavard s'appuie sur [Cohere Transcribe 2 Nano](https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models) et sherpa-onnx (Apache 2.0), ONNX Runtime et Silero VAD (MIT), [Slint](https://slint.dev), la police Schibsted Grotesk (OFL 1.1), les icônes [Phosphor](https://phosphoricons.com) (MIT) et wordfreq (CC BY-SA 4.0). La liste complète est dans l'appli.
+Albavard s'appuie sur [Cohere Transcribe 2 Nano](https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models) et sherpa-onnx (Apache 2.0), ONNX Runtime et Silero VAD (MIT), [Slint](https://slint.dev), la police Schibsted Grotesk (OFL 1.1), les icônes [Phosphor](https://phosphoricons.com) (MIT) et wordfreq (CC BY-SA 4.0). Les prévisions viennent d'[Open-Meteo](https://open-meteo.com) (CC BY 4.0). La liste complète est dans l'appli.
 
 Windows est une marque de Microsoft. Mac et macOS sont des marques d'Apple. Albavard n'est ni affilié à ces entreprises, ni approuvé par elles.
 
