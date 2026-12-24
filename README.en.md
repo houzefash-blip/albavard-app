@@ -12,7 +12,7 @@
 |---|---|---|
 | **File** | Coming soon | Coming soon |
 | **You need** | Windows 10 or 11, 64-bit | Apple chip (M1 or later), macOS 14 or later |
-| **Free space** | 1 GB | 1 GB |
+| **Free space** | 2 GB | 2 GB |
 | **Dictate** | Hold <kbd>Ctrl</kbd> + <kbd>Windows</kbd> | Hold <kbd>Control</kbd> + <kbd>Command</kbd> |
 | **Call the handybird** | <kbd>Windows</kbd> + <kbd>Alt</kbd>, a quick press | <kbd>Option</kbd> + <kbd>Command</kbd>, a quick press |
 

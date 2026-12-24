@@ -12,7 +12,7 @@
 |---|---|---|
 | **Fichier** | Bientôt disponible | Bientôt disponible |
 | **Il te faut** | Windows 10 ou 11, 64 bits | Puce Apple (M1 ou plus récent), macOS 14 minimum |
-| **Place libre** | 1 Go | 1 Go |
+| **Place libre** | 2 Go | 2 Go |
 | **Dicter** | <kbd>Ctrl</kbd> + <kbd>Windows</kbd> maintenues | <kbd>Ctrl</kbd> + <kbd>Commande</kbd> maintenues |
 | **Appeler le bosseur** | <kbd>Windows</kbd> + <kbd>Alt</kbd>, un petit appui | <kbd>Option</kbd> + <kbd>Commande</kbd>, un petit appui |
 
