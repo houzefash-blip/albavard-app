@@ -1,0 +1,71 @@
+<p align="center"><img src="images/banniere.gif" width="100%" alt="Albavard : parle, j'écris. Un albatros marin en pixel art tend un micro devant la mer."></p>
+
+<h1 align="center">Albavard</h1>
+
+<p align="center">Tu gardes deux touches enfoncées, tu parles, tu relâches : le texte s'écrit là où se trouve ton curseur, dans toutes tes applis.<br>Gratuit, sans compte, et ta voix reste sur ton ordinateur.</p>
+
+## Télécharger
+
+| | Windows | Mac |
+|---|---|---|
+| **Fichier** | Bientôt disponible | Bientôt disponible |
+| **Il te faut** | Windows 10 ou 11, 64 bits | Puce Apple (M1 ou plus récent), macOS 14 minimum |
+| **Place libre** | 1 Go | 1 Go |
+| **Dicter** | <kbd>Ctrl</kbd> + <kbd>Windows</kbd> maintenues | <kbd>Ctrl</kbd> + <kbd>Commande</kbd> maintenues |
+| **Appeler le bosseur** | <kbd>Windows</kbd> + <kbd>Alt</kbd>, un petit appui | <kbd>Option</kbd> + <kbd>Commande</kbd>, un petit appui |
+
+Au premier lancement, Albavard télécharge sa voix (516 Mo). Ensuite, la dictée marche sans Internet.
+
+## Ce qu'il fait
+
+<table>
+<tr>
+<td width="50%"><img src="images/dictee.gif" width="100%" alt="L'albatros marin danse avec son micro"></td>
+<td width="50%"><img src="images/bosseur.gif" width="100%" alt="L'albatros bosseur tape avec un marteau"></td>
+</tr>
+<tr>
+<td valign="top"><b>Il écrit ce que tu dis.</b><br>Il enlève les « euh » et les mots répétés, écrit les nombres en chiffres et apprend les noms que tu lui donnes.</td>
+<td valign="top"><b>Il agit quand tu le demandes.</b><br>« Lance YouTube », « minuteur de dix minutes », « range mon bureau ». Il n'envoie rien et ne paie rien à ta place.</td>
+</tr>
+</table>
+
+<p align="center"><img src="images/accueil.png" width="80%" alt="La fenêtre d'accueil d'Albavard"></p>
+
+## Installer
+
+<details>
+<summary><b>Sur Windows</b></summary>
+
+1. Ouvre `Albavard-Installation.exe`. Si ton navigateur hésite à le télécharger, choisis « Conserver ».
+2. Windows affiche « Windows a protégé votre ordinateur » : l'appli n'a pas la signature payante qu'il attend. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
+3. Clique sur « Installer », puis sur « Terminer ».
+4. Donne ton prénom et ton nom, teste ton micro, et laisse-lui le temps de télécharger sa voix.
+
+Pas de bouton « Exécuter quand même » ? Le « Contrôle intelligent des applications » est allumé sur ton PC. Il refuse les applis sans signature payante, et Albavard ne pourra pas s'y installer.
+
+</details>
+
+<details>
+<summary><b>Sur Mac</b></summary>
+
+1. Ouvre `Albavard.dmg` et glisse l'albatros dans Applications.
+2. Ouvre Albavard. Ton Mac refuse la première fois : l'appli n'a pas l'accord payant d'Apple. Clique sur « Terminé », pas sur « Placer dans la corbeille ».
+3. Dans Réglages Système, « Confidentialité et sécurité », tout en bas, clique sur « Ouvrir quand même », puis donne le mot de passe de ton Mac.
+4. Autorise le micro, puis l'accessibilité, qui sert à voir les deux touches et à écrire à ta place.
+5. Depuis macOS 27.3, dans la page Accessibilité : clique sur « + », choisis Albavard, puis « Ignorer les protections du système ».
+
+</details>
+
+## Ta voix et tes données
+
+Ta voix est transcrite sur ton ordinateur et n'est envoyée à personne. Albavard va sur Internet pour télécharger sa voix au premier lancement, et quand tu demandes au bosseur quelque chose qui s'y trouve : une recherche, une vidéo, la météo. Seuls les mots de ta demande partent alors vers le site concerné.
+
+## Conditions et licences
+
+Projet personnel et gratuit, fourni tel quel, sans garantie. Ce dépôt contient les installateurs, pas le code de l'appli.
+
+Albavard s'appuie sur [Cohere Transcribe 2 Nano](https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models) et sherpa-onnx (Apache 2.0), ONNX Runtime et Silero VAD (MIT), [Slint](https://slint.dev), la police Schibsted Grotesk (OFL 1.1), les icônes [Phosphor](https://phosphoricons.com) (MIT) et wordfreq (CC BY-SA 4.0). La liste complète est dans l'appli.
+
+Windows est une marque de Microsoft. Mac et macOS sont des marques d'Apple. Albavard n'est ni affilié à ces entreprises, ni approuvé par elles.
+
+<p align="center">Les nouvelles versions sont annoncées sur X : <a href="https://x.com/HOUZEFA_sh">@HOUZEFA_sh</a></p>
