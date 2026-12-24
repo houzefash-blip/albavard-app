@@ -1,6 +1,8 @@
-<p align="center"><img src="images/banniere.gif" width="100%" alt="Albavard : parle, j'écris. Un albatros marin en pixel art tend un micro devant la mer."></p>
+<p align="center"><img src="images/banniere.webp" width="100%" alt="Albavard : parle, j'écris. Un albatros marin en pixel art tend un micro devant la mer."></p>
 
 <h1 align="center">Albavard</h1>
+
+<p align="center"><b>Français</b> | <a href="README.en.md">English</a></p>
 
 <p align="center">Tu gardes deux touches enfoncées, tu parles, tu relâches : le texte s'écrit là où se trouve ton curseur, dans toutes tes applis.<br>Gratuit, sans compte, et ta voix reste sur ton ordinateur.</p>
 
@@ -70,7 +72,7 @@ Albavard contacte lui-même trois sites, qui voient ton adresse IP comme pour to
 
 Le reste s'ouvre dans ton navigateur ou tes applis, avec tes comptes : Google, Maps, Claude, ChatGPT, WhatsApp, mail ou agenda reçoivent alors les mots que tu as dits.
 
-Tes réglages, tes mots, tes notes, tes rappels et l'historique de tes dictées restent sur ton ordinateur. L'historique est chiffré et tu peux le couper. Le son de ta voix n'est jamais gardé. Sur certains PC Windows, Albavard réveille le micro environ une seconde au démarrage et à ton retour, pour ne pas rater ton premier mot. Ce son est jeté aussitôt.
+Tes réglages, tes mots, tes notes, tes rappels et l'historique de tes dictées restent sur ton ordinateur. Tu peux couper l'historique ; sur Windows, il est chiffré. Le son de ta voix n'est jamais gardé. Sur certains PC Windows, Albavard réveille le micro environ une seconde au démarrage et à ton retour, pour ne pas rater ton premier mot. Ce son est jeté aussitôt.
 
 ## Conditions et licences
 
