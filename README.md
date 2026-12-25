@@ -10,7 +10,7 @@
 
 | | Windows | Mac |
 |---|---|---|
-| **Fichier** | Bientôt disponible | Bientôt disponible |
+| **Fichier** | [**Télécharger**](https://github.com/houzefash-blip/albavard-app/releases/download/v1.6.0/Albavard-Installation.exe)<br>Version 1.6.0, 18 Mo | [**Télécharger**](https://github.com/houzefash-blip/albavard-app/releases/download/v1.6.0/Albavard.dmg)<br>Version 1.6.0, 20 Mo |
 | **Il te faut** | Windows 10 ou 11, 64 bits | Puce Apple (M1 ou plus récent), macOS 14 minimum |
 | **Place libre** | 2 Go | 2 Go |
 | **Dicter** | <kbd>Ctrl</kbd> + <kbd>Windows</kbd> maintenues | <kbd>Ctrl</kbd> + <kbd>Commande</kbd> maintenues |

@@ -10,15 +10,13 @@
 
 | | Windows | Mac |
 |---|---|---|
-| **File** | Coming soon | Coming soon |
+| **File** | [**Download**](https://github.com/houzefash-blip/albavard-app/releases/download/v1.6.0/Albavard-Installation.exe)<br>Version 1.6.0, 18 MB | [**Download**](https://github.com/houzefash-blip/albavard-app/releases/download/v1.6.0/Albavard.dmg)<br>Version 1.6.0, 20 MB |
 | **You need** | Windows 10 or 11, 64-bit | Apple chip (M1 or later), macOS 14 or later |
 | **Free space** | 2 GB | 2 GB |
 | **Dictate** | Hold <kbd>Ctrl</kbd> + <kbd>Windows</kbd> | Hold <kbd>Control</kbd> + <kbd>Command</kbd> |
 | **Call the handybird** | <kbd>Windows</kbd> + <kbd>Alt</kbd>, a quick press | <kbd>Option</kbd> + <kbd>Command</kbd>, a quick press |
 
 On first launch, Albavard downloads its voice model (516 MB). After that, dictation works offline.
-
-The English version of the app will arrive with the first public release.
 
 ## What it does
 
