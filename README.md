@@ -71,7 +71,7 @@ Albavard contacte lui-même trois sites, qui voient ton adresse IP comme pour to
 | YouTube | Quand tu demandes une vidéo ou une musique | Les mots cherchés |
 | Open-Meteo | Quand tu demandes la météo | La ville que tu as donnée |
 
-Le reste s'ouvre dans ton navigateur ou tes applis, avec tes comptes : Google, Maps, Claude, ChatGPT, WhatsApp, mail ou agenda reçoivent alors les mots que tu as dits.
+Le reste s'ouvre dans ton navigateur ou tes applis, avec tes comptes : Google, Maps, Claude, ChatGPT, WhatsApp, mail ou agenda reçoivent alors les mots que tu as dits, ou le texte que tu as sélectionné si tu demandes de le chercher, de le traduire ou de le corriger.
 
 Tes réglages, tes mots, tes notes, tes rappels et l'historique de tes dictées restent sur ton ordinateur. Tu peux couper l'historique ; sur Windows, il est chiffré. Le son de ta voix n'est jamais gardé. Sur certains PC Windows, Albavard réveille le micro environ une seconde au démarrage et à ton retour, pour ne pas rater ton premier mot. Ce son est jeté aussitôt.
 
